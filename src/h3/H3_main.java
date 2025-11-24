@@ -5,7 +5,7 @@ public class H3_main {
 		
 		int [][] einheiten = { {50000,20000,10000,5000,2000,1000,500,200,100,50,20,10,5,2,1},
 				               {0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,} };
-		int input = 1294;
+		int input = 67676;
 		int i = 0;
 		
 		while (i< einheiten[0].length) {
@@ -15,7 +15,7 @@ public class H3_main {
 				input = input - einheiten[0][i]; 
 				}
 				
-			else if (input < einheiten[0][i]) {
+			if (input < einheiten[0][i]) {
 				i++;
 
 			}
